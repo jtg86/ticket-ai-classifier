@@ -1,0 +1,401 @@
+id,text,category,priority
+TCK-01502,"pro: <errorcode> hei, får ikek installert pro. <errorcode>. fungerer på en annen enhet",Adobe,Høy
+TCK-02587,oppstart feiler hei. pc starter ikke. fungerer. fungerer på en annen enhet,Windows/PC,Høy
+TCK-02654,": dropper hei, det",Nettverk/VPN,Medium
+TCK-01056,går ikke (<errorcode>) hei. install går ikke. feil: <errorcode>,Adobe,Høy
+TCK-00706,: får ikke lagt,Printer/Scan,Lav
+TCK-00107,skanning/ hei. fungerer på en annen enhet: ja. det. skjer bare av og til,Printer/Scan,Lav
+TCK-00590,- for elev fungerer...,Skole/Feide,Medium
+TCK-02469,spørsmål hei! det startet etter en oppdatering. jeg har,Annet,Lav
+TCK-02414,skanning/ hei. bruker jobb-pc. det.... fungerer på en annen enhet,Printer/Scan,Lav
+TCK-01601,oppstart feiler hei. pc starter ikke. bruker jobb-pc.!!,Windows/PC,Lav
+TCK-02465,- flytter ikke mail hei. det startet plutselig. fungerer,Outlook/Exchange,Lav
+TCK-00229,: konfliktkopi hei. det startet,OneDrive/SharePoint,Lav
+TCK-00916,-problemer hei. fungerer på en annen enhet: nei. jeg har,Nettverk/VPN,Medium
+TCK-00795,problem i -møte hei. i,Teams,Lav
+TCK-03022,-problemer hei. jeg har prøvd,Nettverk/VPN,Medium
+TCK-03544,oppstart går ikke hei. pc virker ikke. det. har prøvd å starte på nytt,Windows/PC,Lav
+TCK-01074,"- ny telefon hei, jeg",MFA/Innlogging,Medium
+TCK-03352,: synk står fast hei! bruker,OneDrive/SharePoint,Lav
+TCK-01745,"- hei, jeg har prøvd. fungerer på en annen enhet",MFA/Innlogging,Medium
+TCK-01085,får ikke tilgang -. har prøvd å starte på nytt,MFA/Innlogging,Medium
+TCK-00927,trenger hjelp hei. jeg...,Annet,Medium
+TCK-03050,"pc-problem: blue screen hei, fungerer på en",Windows/PC,Medium
+TCK-01118,": dropper hei, fungerer på en annen enhet: ja. bruker!!",Nettverk/VPN,Medium
+TCK-00643,: hei. det startet i dag. jeg har,Skole/Feide,Høy
+TCK-04768,": ikek hei, bruker jobb-pc. jeg har",Printer/Scan,Medium
+TCK-00502,": flytter ikke mail hei, jeg har trøbbel",Outlook/Exchange,Lav
+TCK-04067,spørsmål hei! bruker privat pc. jeg har prøvd,Annet,Medium
+TCK-00334,"pc-trøbbel: oppdatering feiler hei,",Windows/PC,Lav
+TCK-04685,"- feil passord hei, det startet i dag. jeg har",Skole/Feide,Lav
+TCK-00487,skanning/ hei. jeg har prøvd å starte på nytt...,Printer/Scan,Lav
+TCK-01963,trøbbel i -møte hei. i møte,Teams,Lav
+TCK-00394,"pro: <errorcode> hei, får ikke installert pro. <errorcode> kommune: valle. fungerer på en annen enhet",Adobe,Medium
+TCK-04843,skanning/ hei. jeg har prøvd å,Printer/Scan,Medium
+TCK-04867,skanning/ hei. fungerer på en annen enhet:,Printer/Scan,Lav
+TCK-01756,oppstart går ikek hei. pc virker ikek. fungerer på en,Windows/PC,Høy
+TCK-02516,": ingen hei, jeg har prøvd",Nettverk/VPN,Høy
+TCK-03586,: kan ikke bli med i kanal. skjer bare av og til,Teams,Høy
+TCK-04316,": ingen lyd i møte hei,",Teams,Lav
+TCK-04967,: tilgang til delt mappe hei!. skjer bare av og til,OneDrive/SharePoint,Medium
+TCK-02100,oppstart feiler hei. pc virker ikek. bruker privat pc. det,Windows/PC,Høy
+TCK-03600,"kan ikke logge inn - kommer ikke hei, får ikek",MFA/Innlogging,Medium
+TCK-04122,: konfliktkopi hei. fungerer på en annen enhet: nei. bruker...,OneDrive/SharePoint,Lav
+TCK-00030,: tilgang til delt mappe hei! jeg,OneDrive/SharePoint,Lav
+TCK-00066,-problmer hei. bruker privat pc. det startet plutselig. haster...,Nettverk/VPN,Høy
+TCK-00839,": virker ikke hei, bruker jobb-pc. jeg",Nettverk/VPN,Medium
+TCK-03907,kan ikke logge inn -,MFA/Innlogging,Medium
+TCK-03774,: åpner ikek hei! bruker skole-pc. jeg har,OneDrive/SharePoint,Medium
+TCK-04636,": tregt hei, det startet i går. bruker skole-pc. lokasjon:",Nettverk/VPN,Medium
+TCK-03162,": hei, jeg har problem med . fungerer på en",Outlook/Exchange,Lav
+TCK-02660,- hei! kalenderen min fungerer på en,Outlook/Exchange,Medium
+TCK-04616,: feil passord hei. bruker skole-pc. det. skjer bare av og til,Skole/Feide,Lav
+TCK-04629,": -feil hei, det startet i går. jeg har prøvd",Nettverk/VPN,Medium
+TCK-02452,: mangler hei. fungerer på,Skole/Feide,Lav
+TCK-02847,"- for elev fungerer ikek hei, det startet i",Skole/Feide,Medium
+TCK-01145,": offline hei, det startet...",Printer/Scan,Medium
+TCK-03079,": kan ikke bli med i kanal hei, jeg",Teams,Høy
+TCK-01104,problem i -møte hei. i møte i dag fungerer,Teams,Medium
+TCK-00169,-problemer hei. jeg har prøvd å starte på nytt,Nettverk/VPN,Medium
+TCK-01671,skanning/ hei. jeg har prøvd å starte på,Printer/Scan,Medium
+TCK-02571,: innlogging feiler hei.,Skole/Feide,Medium
+TCK-02378,spørsmål!! hei! fungerer på en annen enhet: nei.!!,Annet,Medium
+TCK-04396,-trøbbeler hei. det startet etter,Nettverk/VPN,Medium
+TCK-04258,": flytter ikke mail!! hei, jeg har. fungerer på en annen enhet",Outlook/Exchange,Lav
+TCK-03863,- henger i hei. bruker jobb-pc.,Outlook/Exchange,Lav
+TCK-00024,: konfliktkopi!! hei! jeg har prøvd å starte...,OneDrive/SharePoint,Medium
+TCK-02634,": ikke hei, det startet i dag.. skjer bare av og til",Printer/Scan,Medium
+TCK-03341,: åpner ikke hei! bruker privat pc. det startet etter,OneDrive/SharePoint,Lav
+TCK-02216,oppstart går ikke hei. pc starter ikke.,Windows/PC,Medium
+TCK-03683,spørsmål hei! jeg har prøvd å starte på nytt. fungerer på en annen enhet,Annet,Medium
+TCK-04725,spørsmål hei! jeg har prøvd å,Annet,Medium
+TCK-01908,: synk står fast hei! bruker skole-pc.. startet etter en oppdatering,OneDrive/SharePoint,Lav
+TCK-00085,: innlogging feiler!! hei. bruker jobb-pc.,Skole/Feide,Medium
+TCK-00228,- !! hei. bruker skole-pc. fungerer på en annen. har prøvd å starte på nytt,Outlook/Exchange,Medium
+TCK-00297,"pc-problem: pc virker ikke hei, bruker skole-pc. fungerer på",Windows/PC,Høy
+TCK-01002,": offline hei, jeg",Printer/Scan,Medium
+TCK-02139,får ikek tilgang - kommer ikek!!,MFA/Innlogging,Medium
+TCK-00712,"kan ikke logge inn - kommer ikke hei,",MFA/Innlogging,Medium
+TCK-02802,"pc-trøbbel: profil lastes ikke hei, jeg har prøvd å. har prøvd å starte på nytt",Windows/PC,Medium
+TCK-02528,"kan ikek logge inn - får ikek hei, kommer ikek",MFA/Innlogging,Medium
+TCK-03753,- hei. bruker jobb-pc. fungerer,Outlook/Exchange,Medium
+TCK-03322,trenger hjelp hei. jeg har prøvd å starte på nytt,Annet,Medium
+TCK-03182,spørsmål... hei! bruker jobb-pc. det startet plutselig. jeg har prøvd,Annet,Lav
+TCK-04184,"- hei, det startet plutselig. fungerer på en annen",Skole/Feide,Høy
+TCK-01616,: tilgang til delt mappe hei! bruker privat!!. skjer bare av og til,OneDrive/SharePoint,Lav
+TCK-03025,"pro: error <errorcode>... hei, får ikke",Adobe,Medium
+TCK-01414,"kan ikke logge inn - får ikke ... hei, får",MFA/Innlogging,Medium
+TCK-00764,oppstart går ikke hei. pc virker ikke. jeg har prøvd,Windows/PC,Lav
+TCK-00656,"- spør hele tiden hei,",MFA/Innlogging,Medium
+TCK-04798,spørsmål hei! jeg har prøvd å starte på,Annet,Medium
+TCK-03850,"pc-trøbbel: pc starter ikke hei, det startet",Windows/PC,Høy
+TCK-04154,"- feil passord hei,",Skole/Feide,Lav
+TCK-00469,"kan ikke logge inn - spør hele tiden hei,",MFA/Innlogging,Medium
+TCK-00158,": kamera funker ikke hei,",Teams,Medium
+TCK-01296,: synk står fast... hei! det.... startet etter en oppdatering,OneDrive/SharePoint,Lav
+TCK-00498,skanning/!! hei. jeg har prøvd å starte på,Printer/Scan,Lav
+TCK-04741,skanning/ hei. det startet,Printer/Scan,Medium
+TCK-02941,trenger hjelp!! hei. bruker,Annet,Medium
+TCK-03457,"pro: <errorcode> hei, får ikek installert pro.",Adobe,Høy
+TCK-00374,feiler (<errorcode>) hei. install feiler. feil: <errorcode>...,Adobe,Medium
+TCK-00080,trenger hjelp hei. jeg har prøvd å starte på,Annet,Lav
+TCK-01554,- flytter ikke mail,Outlook/Exchange,Medium
+TCK-01670,": hei, jeg har. skjer bare av og til",Outlook/Exchange,Lav
+TCK-02132,går ikke (<errorcode>) hei. install,Adobe,Medium
+TCK-04440,skanning/ hei. bruker jobb-pc. jeg har prøvd å. fungerer på en annen enhet,Printer/Scan,Medium
+TCK-00466,trenger hjelp hei. fungerer på en annen enhet: nei. bruker. har prøvd å starte på nytt,Annet,Lav
+TCK-00249,- flytter ikek mail hei. jeg har prøvd,Outlook/Exchange,Lav
+TCK-00932,"pro: error <errorcode> hei,",Adobe,Lav
+TCK-01336,"- hei, det startet i",Skole/Feide,Høy
+TCK-04525,"- feil passord hei, det startet etter en oppdatering.",Skole/Feide,Lav
+TCK-01339,: åpner ikke!! hei. jeg har prøvd...,OneDrive/SharePoint,Medium
+TCK-01407,spørsmål hei! bruker skole-pc.. har prøvd å starte på nytt,Annet,Lav
+TCK-01091,"pro: <errorcode> hei, får ikke installert pro. <errorcode> kommune: tvedestrand. startet etter en oppdatering",Adobe,Høy
+TCK-04210,": feil hei, det. startet etter en oppdatering",Printer/Scan,Lav
+TCK-00743,": ikke hei, fungerer på en annen enhet: nei.",Printer/Scan,Medium
+TCK-02324,kan ikke logge inn -,MFA/Innlogging,Medium
+TCK-03602,"pc-problem: blue screen hei, bruker skole-pc.",Windows/PC,Lav
+TCK-02124,spørsmål hei! jeg har,Annet,Medium
+TCK-02095,": kamera funker ikke hei, jeg har prøvd å",Teams,Medium
+TCK-00241,: åpner ikke hei. bruker privat pc. jeg har prøvd. skjer bare av og til,OneDrive/SharePoint,Lav
+TCK-02352,": dropper hei, jeg",Nettverk/VPN,Medium
+TCK-01371,"- feil passord hei, jeg har...",Skole/Feide,Medium
+TCK-01058,"pro: <errorcode> hei, får ikke installert pro. <errorcode>!!",Adobe,Lav
+TCK-04817,": blir hengende!! hei, jeg har prøvd å starte på",Printer/Scan,Medium
+TCK-00200,-problemer hei. det startet plutselig. bruker privat pc. fungerer,Nettverk/VPN,Høy
+TCK-02281,"- for elev fungerer ikke hei, det startet",Skole/Feide,Medium
+TCK-04750,feiler (<errorcode>)!! hei. install. startet etter en oppdatering,Adobe,Medium
+TCK-02221,"får ikke tilgang - spør hele tiden hei,. fungerer på en annen enhet",MFA/Innlogging,Medium
+TCK-04772,"pro: <errorcode> hei, får ikke installert!!. skjer bare av og til",Adobe,Høy
+TCK-02820,": dropper hei, fungerer på en annen enhet: ja. jeg",Nettverk/VPN,Medium
+TCK-03151,skanning/ hei. det startet etter en oppdatering. fungerer på. har prøvd å starte på nytt,Printer/Scan,Medium
+TCK-04257,": ingen hei, jeg har prøvd å starte!!",Nettverk/VPN,Høy
+TCK-03108,feiler (<errorcode>) hei. install,Adobe,Høy
+TCK-01974,trenger hjelp hei. fungerer på,Annet,Medium
+TCK-01376,"pc-problem: blue screen!! hei, bruker skole-pc. det startet. fungerer på en annen enhet",Windows/PC,Lav
+TCK-03969,": dropper hei, bruker jobb-pc. jeg har prøvd å starte",Nettverk/VPN,Medium
+TCK-04063,skanning/ hei. det startet i går. fungerer,Printer/Scan,Medium
+TCK-04446,: tilgang til delt mappe hei. bruker privat pc.,OneDrive/SharePoint,Medium
+TCK-03558,- hei. gjelder også og/eller . jeg har,Outlook/Exchange,Lav
+TCK-00965,"pc-problem: pc virker ikke hei,...",Windows/PC,Høy
+TCK-00180,": henger i !! hei, jeg har",Outlook/Exchange,Medium
+TCK-03699,": flytter ikke mail hei, jeg har problem med",Outlook/Exchange,Lav
+TCK-03822,skanning/ hei. jeg har prøvd å starte på nytt 2. fungerer på en annen enhet,Printer/Scan,Medium
+TCK-04879,feiler (error <errorcode>) hei. install feiler. feil: error <errorcode>. har prøvd å starte på nytt,Adobe,Medium
+TCK-03900,"pro: <errorcode> hei, får ikek installert pro. <errorcode> kommune: tvedestrand",Adobe,Høy
+TCK-04488,: innlogging feiler hei. bruker privat pc. jeg har,Skole/Feide,Lav
+TCK-03239,problem i -møte hei. i møte,Teams,Medium
+TCK-02975,-trøbbeler hei. jeg har prøvd å starte på nytt,Nettverk/VPN,Medium
+TCK-03581,: synk står fast hei! fungerer på,OneDrive/SharePoint,Lav
+TCK-02888,- hei! kalenderen min gjelder også og/eller . bruker privat. startet etter en oppdatering,Outlook/Exchange,Lav
+TCK-02576,- henger i hei!,Outlook/Exchange,Medium
+TCK-01420,- henger i hei. bruker jobb-pc. det startet,Outlook/Exchange,Lav
+TCK-03908,skanning/ hei. jeg har prøvd å. fungerer på en annen enhet,Printer/Scan,Medium
+TCK-04674,: mangler filer hei! det startet i,OneDrive/SharePoint,Medium
+TCK-04903,: åpner ikek hei! fungerer på en annen enhet:,OneDrive/SharePoint,Lav
+TCK-01861,feiler (<errorcode>) hei. install feiler. feil: <errorcode>,Adobe,Medium
+TCK-00009,-trøbbeler hei. bruker jobb-pc. det,Nettverk/VPN,Medium
+TCK-02895,trenger hjelp hei. jeg,Annet,Medium
+TCK-02848,: kan ikke bli med i kanal,Teams,Høy
+TCK-03665,oppstart feiler hei. pc starter ikke. bruker jobb-pc. det startet. fungerer på en annen enhet,Windows/PC,Høy
+TCK-00145,går ikke (<errorcode>) hei. install går,Adobe,Høy
+TCK-02105,"pc-trøbbel: oppdatering feiler hei, fungerer på en annen enhet:",Windows/PC,Lav
+TCK-03144,: innlogging feiler... hei. fungerer på en annen enhet: nei.!!. startet etter en oppdatering,Skole/Feide,Medium
+TCK-00842,oppstart feiler hei. pc starter ikke.,Windows/PC,Høy
+TCK-01129,-problemer hei. jeg har prøvd å starte,Nettverk/VPN,Medium
+TCK-00152,"- mangler hei, det startet i går. jeg. skjer bare av og til",Skole/Feide,Medium
+TCK-03592,: for elev fungerer ikke hei. det startet i går.,Skole/Feide,Medium
+TCK-01053,: kan ikek bli med i kanal,Teams,Høy
+TCK-01591,: synk står fast hei. jeg har prøvd å. har prøvd å starte på nytt,OneDrive/SharePoint,Lav
+TCK-03009,: mangler hei. det startet plutselig. jeg har,Skole/Feide,Lav
+TCK-02030,"- spør hele tiden hei,",MFA/Innlogging,Medium
+TCK-03419,problem i -møte hei.,Teams,Lav
+TCK-01808,"pro: <errorcode> hei, får ikke installert pro.",Adobe,Lav
+TCK-02697,": -feil hei, bruker skole-pc. jeg...",Nettverk/VPN,Medium
+TCK-03040,- vises ikke hei. jeg har prøvd å starte på. skjer bare av og til,Outlook/Exchange,Medium
+TCK-00473,pc-problem: oppdatering går ikke. skjer bare av og til,Windows/PC,Lav
+TCK-03290,: hei. jeg har prøvd å starte på nytt 3,Skole/Feide,Høy
+TCK-04075,spørsmål... hei! fungerer på en annen enhet:,Annet,Lav
+TCK-03497,: tilgang til delt mappe,OneDrive/SharePoint,Medium
+TCK-00280,trenger hjelp hei. bruker jobb-pc. det startet i,Annet,Lav
+TCK-01742,"- spør hele tiden hei, det startet i dag. får!!. skjer bare av og til",MFA/Innlogging,Medium
+TCK-04625,- vises ikek hei. det startet,Outlook/Exchange,Lav
+TCK-02887,"- for elev fungerer ikke hei, det startet etter. fungerer på en annen enhet",Skole/Feide,Medium
+TCK-01942,"pc-problem: oppdatering går ikke hei, jeg!!",Windows/PC,Lav
+TCK-00101,trenger hjelp hei. bruker privat pc. fungerer på en annen,Annet,Lav
+TCK-02805,kan ikke logge inn,MFA/Innlogging,Medium
+TCK-03571,"pc-problm: blue screen hei, bruker jobb-pc. jeg har. fungerer på en annen enhet",Windows/PC,Lav
+TCK-03685,spørsmål... hei! fungerer på en annen enhet: nei. det,Annet,Medium
+TCK-03662,": -feil hei, jeg har. skjer bare av og til",Nettverk/VPN,Medium
+TCK-00531,skanning/ hei. bruker skole-pc. fungerer på en annen enhet:,Printer/Scan,Medium
+TCK-01887,"pc-problm: profil lastes ikek hei, det startet i dag.",Windows/PC,Lav
+TCK-00682,": virker ikke hei, bruker privat pc.",Nettverk/VPN,Medium
+TCK-03795,": tregt hei, bruker privat pc. det startet. har prøvd å starte på nytt",Nettverk/VPN,Medium
+TCK-03945,oppstart går ikke hei. pc starter ikke. bruker,Windows/PC,Høy
+TCK-04667,"pro: error <errorcode>!! hei, får ikek installert pro.",Adobe,Høy
+TCK-02019,": ingen hei, bruker jobb-pc. det. har prøvd å starte på nytt",Nettverk/VPN,Høy
+TCK-01097,oppstart går ikke hei. pc virker ikke. bruker jobb-pc.,Windows/PC,Høy
+TCK-00830,"kan ikek logge inn - får ikek hei,. skjer bare av og til",MFA/Innlogging,Medium
+TCK-02806,": tregt hei, jeg har prøvd å starte på",Nettverk/VPN,Medium
+TCK-03830,problem i -møte hei.,Teams,Lav
+TCK-04382,"pro: <errorcode> hei, får ikek installert pro. <errorcode> kommune:. skjer bare av og til",Adobe,Høy
+TCK-03892,"pc-trøbbel: pc virker ikke hei, fungerer på en annen enhet:",Windows/PC,Høy
+TCK-00765,": tregt hei, fungerer på en annen!!",Nettverk/VPN,Medium
+TCK-02768,: mangler filer hei. det startet i dag. jeg,OneDrive/SharePoint,Medium
+TCK-04329,-trøbbeler hei. det startet etter en oppdatering. jeg har prøvd,Nettverk/VPN,Medium
+TCK-03296,-trøbbeler hei. bruker skole-pc. jeg har prøvd å starte,Nettverk/VPN,Medium
+TCK-02195,spørsmål hei! det startet,Annet,Medium
+TCK-02358,": tregt hei, bruker privat!!",Nettverk/VPN,Medium
+TCK-03426,skanning/ hei. fungerer på en annen enhet:,Printer/Scan,Medium
+TCK-03980,: synk står fast!! hei. det,OneDrive/SharePoint,Lav
+TCK-00912,": dropper hei, det startet plutselig. bruker",Nettverk/VPN,Medium
+TCK-03146,": feil hei, jeg har prøvd å",Printer/Scan,Medium
+TCK-01000,: åpner ikke hei. bruker jobb-pc. fungerer på,OneDrive/SharePoint,Lav
+TCK-03654,"- får ikke ... hei, fungerer på en annen. skjer bare av og til",MFA/Innlogging,Medium
+TCK-02484,spørsmål hei! fungerer på. startet etter en oppdatering,Annet,Medium
+TCK-04077,skanning/ hei. jeg har prøvd.... startet etter en oppdatering,Printer/Scan,Lav
+TCK-02371,"pc-problem: pc starter ikke hei, jeg har prøvd å",Windows/PC,Høy
+TCK-04839,-problemer!! hei. jeg har. skjer bare av og til,Nettverk/VPN,Høy
+TCK-00034,- hei. jeg har prøvd,Outlook/Exchange,Medium
+TCK-03790,trenger hjelp hei. jeg. fungerer på en annen enhet,Annet,Medium
+TCK-01021,: kan ikke bli med,Teams,Høy
+TCK-01648,-problmer hei. jeg har prøvd å starte på nytt...,Nettverk/VPN,Medium
+TCK-00734,- hei. fungerer på en annen,Outlook/Exchange,Lav
+TCK-04583,: tilgang til delt mappe hei!. fungerer på en annen enhet,OneDrive/SharePoint,Lav
+TCK-03275,trøbbel i -møte... hei. i møte. har prøvd å starte på nytt,Teams,Lav
+TCK-01621,"- feil passord hei,",Skole/Feide,Medium
+TCK-03136,"pc-problem: bitlocker recovery hei, jeg",Windows/PC,Høy
+TCK-02690,spørsmål hei! fungerer på en annen enhet:,Annet,Medium
+TCK-02708,skanning/ hei. det startet plutselig. bruker jobb-pc.,Printer/Scan,Lav
+TCK-00298,feiler (<errorcode>) hei. install feiler. feil:,Adobe,Medium
+TCK-02340,: konfliktkopi hei. det startet i går. fungerer på en,OneDrive/SharePoint,Lav
+TCK-00654,- flytter ikek mail hei! kalenderen min jeg,Outlook/Exchange,Medium
+TCK-03775,"pc-problem: profil lastes ikke hei, fungerer på en annen",Windows/PC,Lav
+TCK-01256,"- kommer ikke hei, får , men",MFA/Innlogging,Medium
+TCK-04521,feiler (error <errorcode>) hei.,Adobe,Høy
+TCK-00231,skanning/ hei. fungerer på en annen. startet etter en oppdatering,Printer/Scan,Lav
+TCK-03277,-problemer hei. det startet i dag. jeg,Nettverk/VPN,Medium
+TCK-03231,: feil passord hei. det startet i går. fungerer,Skole/Feide,Lav
+TCK-00692,skanning/ hei. bruker privat pc. det. startet etter en oppdatering,Printer/Scan,Lav
+TCK-02755,": tregt... hei, fungerer på",Nettverk/VPN,Medium
+TCK-04864,: får ikek lagt til. fungerer på en annen enhet,Printer/Scan,Lav
+TCK-00970,"- innlogging går ikke hei,. skjer bare av og til",Skole/Feide,Medium
+TCK-00634,: synk står fast hei. det startet etter en oppdatering.,OneDrive/SharePoint,Medium
+TCK-04093,: mangler filer hei.,OneDrive/SharePoint,Medium
+TCK-04078,": !! hei, jeg har problem med . det. startet etter en oppdatering",Outlook/Exchange,Medium
+TCK-01322,oppstart feiler hei. pc virker,Windows/PC,Høy
+TCK-01832,skanning/!! hei. fungerer på en annen enhet: ja.,Printer/Scan,Lav
+TCK-02179,": hei, jeg har problem med . det",Outlook/Exchange,Lav
+TCK-01418,oppstart feiler hei. pc starter!!,Windows/PC,Høy
+TCK-01783,"pro: <errorcode> hei, får",Adobe,Høy
+TCK-04716,: tilgang til delt mappe,OneDrive/SharePoint,Medium
+TCK-04702,: åpner ikke hei. jeg har prøvd å starte på,OneDrive/SharePoint,Lav
+TCK-04119,problem i -møte hei. i møte i dag problemet,Teams,Medium
+TCK-01653,spørsmål hei! fungerer på en annen enhet:!!,Annet,Lav
+TCK-01484,": virker ikek hei, det startet i dag.",Nettverk/VPN,Medium
+TCK-02276,spørsmål hei! bruker privat pc.,Annet,Medium
+TCK-00878,": kamera funker ikke... hei, problemet skjer spesielt i!!",Teams,Medium
+TCK-03526,": lagger hei, bruker jobb-pc. det startet i går.",Teams,Medium
+TCK-02017,går ikek (<errorcode>) hei. install går ikek. feil: <errorcode>,Adobe,Lav
+TCK-00427,skanning/... hei. bruker skole-pc. det,Printer/Scan,Medium
+TCK-00627,oppstart feiler hei. pc starter. startet etter en oppdatering,Windows/PC,Medium
+TCK-01590,": dropper hei, det startet etter en oppdatering. jeg. fungerer på en annen enhet",Nettverk/VPN,Medium
+TCK-02224,trenger hjelp hei. fungerer på en annen enhet: nei. bruker. har prøvd å starte på nytt,Annet,Medium
+TCK-02218,- flytter ikke mail,Outlook/Exchange,Lav
+TCK-04484,spørsmål hei! bruker jobb-pc. jeg har prøvd å,Annet,Medium
+TCK-01486,"- spør hele tiden hei, det startet plutselig.. startet etter en oppdatering",MFA/Innlogging,Medium
+TCK-01740,"- får ikke hei, fungerer på en annen enhet: ja.. har prøvd å starte på nytt",MFA/Innlogging,Medium
+TCK-02481,"pro: <errorcode> hei, får ikke installert pro. <errorcode> kommune:",Adobe,Høy
+TCK-02585,"pro: <errorcode> hei, får ikke",Adobe,Lav
+TCK-02894,problem i -møte... hei. i møte i dag problemet skjer,Teams,Høy
+TCK-00150,: tilgang til delt. startet etter en oppdatering,OneDrive/SharePoint,Medium
+TCK-00677,- vises ikke hei! kalenderen min!!,Outlook/Exchange,Lav
+TCK-01262,-problemer hei. det startet i dag. fungerer på,Nettverk/VPN,Høy
+TCK-04918,trenger hjelp hei. fungerer på en annen enhet:. har prøvd å starte på nytt,Annet,Lav
+TCK-00013,": dropper hei, jeg har prøvd å starte på",Nettverk/VPN,Medium
+TCK-01834,: åpner ikek!! hei!,OneDrive/SharePoint,Medium
+TCK-03249,": -feil hei, bruker skole-pc. jeg har prøvd",Nettverk/VPN,Medium
+TCK-01492,": møtelink virker ikek hei, fungerer på en annen enhet:",Teams,Lav
+TCK-02728,går ikke (<errorcode>)!! hei.!!,Adobe,Medium
+TCK-03687,oppstart feiler hei. pc virker!!,Windows/PC,Høy
+TCK-01425,: får ikek lagt til,Printer/Scan,Medium
+TCK-04606,": feil hei, det startet etter en",Printer/Scan,Medium
+TCK-04596,- hei. gjelder også og/eller. startet etter en oppdatering,Outlook/Exchange,Lav
+TCK-00732,går ikke (error <errorcode>) hei. install går ikke. feil:,Adobe,Lav
+TCK-01232,problem i -møte hei.,Teams,Medium
+TCK-01635,"får ikke tilgang - hei, får ikek logget inn. det. fungerer på en annen enhet",MFA/Innlogging,Medium
+TCK-03937,: mangler hei. jeg har prøvd!!. skjer bare av og til,Skole/Feide,Medium
+TCK-01211,: får ikek lagt,Printer/Scan,Medium
+TCK-03269,"pc-problm: blue screen hei, fungerer på",Windows/PC,Lav
+TCK-01935,"pc-trøbbel: bitlocker recovery hei, bruker privat pc.",Windows/PC,Høy
+TCK-00554,spørsmål hei! jeg har prøvd å,Annet,Medium
+TCK-00492,"kan ikke logge inn - får ikke hei, kommer ikke!!",MFA/Innlogging,Medium
+TCK-02963,oppstart feiler!! hei. pc virker ikke. det startet i går.,Windows/PC,Høy
+TCK-02330,"- får ikek hei, det",MFA/Innlogging,Medium
+TCK-02196,"- innlogging feiler hei, jeg har prøvd å",Skole/Feide,Medium
+TCK-03065,-problemer hei. det startet!!,Nettverk/VPN,Medium
+TCK-00658,: for elev fungerer ikke hei. det startet. startet etter en oppdatering,Skole/Feide,Medium
+TCK-02375,"pro: <errorcode> hei, får ikke",Adobe,Høy
+TCK-02226,"- ny telefon... hei, får , men blir",MFA/Innlogging,Medium
+TCK-04265,- flytter ikke mail hei. bruker jobb-pc. det,Outlook/Exchange,Lav
+TCK-01171,problem i -møte hei. i møte i,Teams,Lav
+TCK-00133,trenger hjelp hei. fungerer på en,Annet,Lav
+TCK-00472,: får ikke lagt til,Printer/Scan,Medium
+TCK-03226,spørsmål hei! jeg har prøvd. har prøvd å starte på nytt,Annet,Medium
+TCK-01406,problem i -møte hei. i møte i dag,Teams,Medium
+TCK-02877,"- får ikek !! hei, fungerer på.... startet etter en oppdatering",MFA/Innlogging,Medium
+TCK-04505,"- hei, fungerer på",MFA/Innlogging,Medium
+TCK-04693,"- hei, jeg har!!",Skole/Feide,Høy
+TCK-02827,": blir hengende hei, fungerer",Printer/Scan,Medium
+TCK-00288,oppstart feiler hei. pc starter ikke.,Windows/PC,Lav
+TCK-01870,problem i -møte hei. i møte i,Teams,Lav
+TCK-03115,problem i -møte hei. i møte i dag,Teams,Medium
+TCK-03626,"- for elev fungerer ikke hei, det startet plutselig.",Skole/Feide,Lav
+TCK-02313,spørsmål hei! bruker jobb-pc. fungerer på en,Annet,Medium
+TCK-04924,- hei. gjelder også og/eller,Outlook/Exchange,Lav
+TCK-01619,- hei. gjelder også og/eller .,Outlook/Exchange,Medium
+TCK-00995,: synk står fast hei! bruker skole-pc.,OneDrive/SharePoint,Medium
+TCK-01804,"- feil passord hei, fungerer på",Skole/Feide,Lav
+TCK-02643,- hei! kalenderen min gjelder også,Outlook/Exchange,Medium
+TCK-04803,"får ikek tilgang - spør hele tiden hei, kommer ikek. skjer bare av og til",MFA/Innlogging,Medium
+TCK-03536,": vises ikek hei, jeg har problem med . gjelder...",Outlook/Exchange,Lav
+TCK-04832,"- hei, fungerer på en. skjer bare av og til",MFA/Innlogging,Medium
+TCK-03912,problem i -møte hei. i møte!!,Teams,Lav
+TCK-02108,: mangler filer hei. bruker jobb-pc. fungerer på en annen. fungerer på en annen enhet,OneDrive/SharePoint,Lav
+TCK-03045,": ikke hei, det startet plutselig. fungerer på en",Printer/Scan,Medium
+TCK-00417,: tilgang til delt,OneDrive/SharePoint,Lav
+TCK-00978,": virker ikke hei, jeg har",Nettverk/VPN,Medium
+TCK-02418,pc-problem: pc virker ikke,Windows/PC,Høy
+TCK-00506,"- får ikke hei, bruker jobb-pc. jeg",MFA/Innlogging,Medium
+TCK-04153,: tilgang til delt mappe hei. bruker,OneDrive/SharePoint,Lav
+TCK-04256,spørsmål hei! det startet plutselig. bruker privat pc. mvh mette,Annet,Medium
+TCK-03942,-problemer hei. bruker jobb-pc. det startet,Nettverk/VPN,Medium
+TCK-00415,: mangler filer... hei! det startet i dag.,OneDrive/SharePoint,Medium
+TCK-04149,- vises ikke... hei. gjelder,Outlook/Exchange,Lav
+TCK-01184,- flytter ikek mail hei!...,Outlook/Exchange,Lav
+TCK-00486,-problmer hei. det startet i dag. bruker,Nettverk/VPN,Medium
+TCK-00894,"pro: error <errorcode> hei, får ikke installert pro. error <errorcode>...",Adobe,Høy
+TCK-00806,oppstart feiler hei. pc,Windows/PC,Lav
+TCK-00556,": dropper hei, fungerer på en annen",Nettverk/VPN,Medium
+TCK-03826,: mangler hei. bruker skole-pc. jeg har prøvd,Skole/Feide,Medium
+TCK-01198,- hei. jeg har. har prøvd å starte på nytt,Outlook/Exchange,Medium
+TCK-04254,går ikek (error <errorcode>) hei. install går ikek. feil:. startet etter en oppdatering,Adobe,Medium
+TCK-04059,"- for elev fungerer ikek hei,.... startet etter en oppdatering",Skole/Feide,Lav
+TCK-01294,kan ikek logge inn -,MFA/Innlogging,Medium
+TCK-02222,oppstart feiler hei. pc starter ikke. fungerer på en annen. startet etter en oppdatering,Windows/PC,Medium
+TCK-03505,": hei, jeg har problem med . jeg har prøvd",Outlook/Exchange,Medium
+TCK-03655,-problemer hei. jeg har prøvd å starte på nytt,Nettverk/VPN,Medium
+TCK-04759,- hei. det startet i dag. gjelder,Outlook/Exchange,Lav
+TCK-03007,oppstart går ikke hei.. skjer bare av og til,Windows/PC,Medium
+TCK-02094,"- feil passord hei, fungerer på en annen enhet:",Skole/Feide,Medium
+TCK-02188,skanning/ hei. bruker jobb-pc.,Printer/Scan,Medium
+TCK-03037,- vises ikke hei. jeg har prøvd å starte,Outlook/Exchange,Lav
+TCK-03919,": får ikek lagt til hei, det startet. skjer bare av og til",Printer/Scan,Lav
+TCK-01273,": hei, jeg har",Outlook/Exchange,Medium
+TCK-00291,: kan ikek bli med i,Teams,Høy
+TCK-04828,oppstart går ikke hei. pc starter ikek. bruker,Windows/PC,Høy
+TCK-00253,problem i -møte hei. i møte,Teams,Lav
+TCK-03246,": offline hei, fungerer på en annen enhet: ja. bruker",Printer/Scan,Lav
+TCK-00351,trenger hjelp hei. fungerer på en annen. skjer bare av og til,Annet,Medium
+TCK-01188,"- innlogging feiler hei, fungerer på en annen enhet:",Skole/Feide,Lav
+TCK-01962,- henger i hei!,Outlook/Exchange,Lav
+TCK-00423,"pro: <errorcode> hei, får",Adobe,Høy
+TCK-00091,: mangler filer hei! det startet. skjer bare av og til,OneDrive/SharePoint,Medium
+TCK-03730,-trøbbeler hei. det startet plutselig. bruker skole-pc. jeg har,Nettverk/VPN,Medium
+TCK-02237,: ingen lyd i møte,Teams,Lav
+TCK-00671,- vises ikke hei! kalenderen min bruker jobb-pc. gjelder,Outlook/Exchange,Medium
+TCK-03041,: kan ikke bli med i,Teams,Høy
+TCK-00027,skanning/ hei. jeg har prøvd å starte på nytt 3,Printer/Scan,Lav
+TCK-00430,skanning/ hei. fungerer på en annen enhet: ja. jeg,Printer/Scan,Medium
+TCK-00684,trenger hjelp hei. bruker skole-pc. jeg,Annet,Medium
+TCK-04464,"pc-problem: pc starter ikek... hei, fungerer på en annen",Windows/PC,Høy
+TCK-03946,": dropper... hei, jeg har prøvd å",Nettverk/VPN,Medium
+TCK-03524,: synk står fast hei. bruker,OneDrive/SharePoint,Lav
+TCK-01542,": lagger hei, det startet plutselig. problemet skjer. fungerer på en annen enhet",Teams,Lav
+TCK-02032,"pc-trøbbel: pc virker ikke hei, bruker",Windows/PC,Høy
+TCK-02233,kan ikke logge inn -,MFA/Innlogging,Medium
+TCK-04121,": tregt hei, det startet etter en oppdatering.!!",Nettverk/VPN,Medium
+TCK-03236,feiler (<errorcode>) hei. install,Adobe,Høy
+TCK-00255,": kamera funker ikke hei, bruker skole-pc.",Teams,Lav
+TCK-01030,: åpner ikke... hei!. har prøvd å starte på nytt,OneDrive/SharePoint,Medium
+TCK-04393,: mangler filer hei! det startet i. har prøvd å starte på nytt,OneDrive/SharePoint,Lav
+TCK-03801,"- ny telefon hei,",MFA/Innlogging,Medium
+TCK-04311,-problemer hei. fungerer på. skjer bare av og til,Nettverk/VPN,Medium
+TCK-02510,: innlogging går ikke hei. fungerer på en annen enhet:,Skole/Feide,Lav
+TCK-02293,trenger hjelp hei. fungerer på en annen enhet:,Annet,Lav
+TCK-01324,-trøbbeler hei. jeg har prøvd. har prøvd å starte på nytt,Nettverk/VPN,Medium
+TCK-01551,"pro: error <errorcode> hei,",Adobe,Medium
+TCK-04648,": henger i hei, jeg",Outlook/Exchange,Lav
+TCK-00316,- hei. fungerer på,Outlook/Exchange,Lav
+TCK-01243,: for elev fungerer ikek hei. jeg,Skole/Feide,Medium
+TCK-02451,går ikke (error <errorcode>) hei. install,Adobe,Høy
+TCK-01579,": feil hei, bruker privat",Printer/Scan,Lav
+TCK-04626,"- spør hele tiden hei, får , men blir",MFA/Innlogging,Medium
+TCK-03117,"får ikek tilgang - kommer ikek hei, får ikek",MFA/Innlogging,Medium
+TCK-00070,oppstart feiler hei. pc starter ikek.,Windows/PC,Høy
+TCK-00860,": offline hei, fungerer på en annen!!. startet etter en oppdatering",Printer/Scan,Medium
+TCK-02754,trenger hjelp hei. bruker privat pc. det startet etter...,Annet,Lav
+TCK-01633,trenger hjelp hei. det. har prøvd å starte på nytt,Annet,Lav
+TCK-01651,-problemer hei. fungerer på en annen enhet: nei. bruker,Nettverk/VPN,Høy
+TCK-03861,: ingen lyd i. har prøvd å starte på nytt,Teams,Medium
+TCK-03107,"- ny telefon hei, får , men blir",MFA/Innlogging,Medium
